@@ -1,7 +1,7 @@
 {
   "id": "note-spaces",
   "name": "Note Spaces",
-  "version": "0.58.0",
+  "version": "0.58.1",
   "minAppVersion": "1.15.0",
   "description": "Arc-browser-style spaces for your notes: per-space pinned and temporary tabs, idle auto-archive with per-space history.",
   "author": "Mason",
